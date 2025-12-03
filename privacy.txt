@@ -1,0 +1,111 @@
+Política de Privacidade - Fullstore
+
+Última atualização: 3 de Dezembro de 2025
+
+Bem-vindo ao Fullstore. A sua privacidade é muito importante para nós. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos e compartilhamos suas informações pessoais ao utilizar nosso aplicativo.
+
+Ao baixar e usar o Fullstore, você concorda com a coleta e uso de informações de acordo com esta política.
+
+1. Coleta de Dados
+
+Podemos coletar diferentes tipos de informações para fornecer e melhorar nosso serviço:
+
+a. Informações Fornecidas pelo Usuário
+
+Ao utilizar nosso aplicativo, podemos solicitar que você nos forneça certas informações de identificação pessoal, que podem incluir, mas não se limitam a:
+
+Nome
+
+Endereço de e-mail
+
+CPF
+
+b. Informações Coletadas Automaticamente
+
+Coletamos informações automaticamente sempre que você utiliza o aplicativo. Isso pode incluir:
+
+Endereço IP
+
+Modelo do dispositivo
+
+Versão do sistema operacional
+
+Identificadores únicos do dispositivo (Device ID)
+
+Dados de falhas (Crash logs) e desempenho
+
+c. Permissões do Dispositivo
+
+O aplicativo pode solicitar permissões para acessar recursos do seu dispositivo, tais como:
+
+Armazenamento: Para ler e gravar arquivos necessários para o funcionamento do app.
+
+Câmera: [Descreva o motivo, ex: Para escanear códigos QR ou tirar fotos de perfil].
+
+Localização: [Descreva o motivo, ex: Para fornecer recomendações baseadas na sua região].
+
+[Liste outras permissões sensíveis aqui].
+
+2. Uso dos Dados
+
+Utilizamos os dados coletados para as seguintes finalidades:
+
+Fornecer e manter o funcionamento do Fullstore.
+
+Notificá-lo sobre alterações no nosso serviço.
+
+Permitir que você participe de recursos interativos.
+
+Fornecer suporte ao cliente.
+
+Reunir análises ou informações valiosas para melhorar o nosso aplicativo.
+
+Monitorar o uso do serviço.
+
+Detectar, prevenir e resolver problemas técnicos.
+
+3. Serviços de Terceiros
+
+Podemos empregar empresas e indivíduos terceirizados para facilitar nosso serviço ("Provedores de Serviço"), fornecer o serviço em nosso nome ou nos ajudar a analisar como nosso serviço é utilizado.
+
+Esses terceiros têm acesso aos seus Dados Pessoais apenas para realizar essas tarefas em nosso nome e são obrigados a não os divulgar ou usar para qualquer outra finalidade.
+
+Links para as políticas de privacidade dos provedores de serviços terceirizados utilizados pelo aplicativo:
+
+Google Play Services
+
+Firebase Analytics
+
+4. Segurança dos Dados
+
+A segurança dos seus dados é importante para nós, mas lembre-se de que nenhum método de transmissão pela Internet ou método de armazenamento eletrônico é 100% seguro. Embora nos esforcemos para usar meios comercialmente aceitáveis para proteger suas informações pessoais, não podemos garantir sua segurança absoluta.
+
+5. Direitos do Usuário (LGPD)
+
+Se você reside no Brasil, tem direitos garantidos pela Lei Geral de Proteção de Dados (LGPD). Isso inclui o direito de:
+
+Solicitar acesso aos dados que temos sobre você.
+
+Solicitar a correção de dados incorretos ou desatualizados.
+
+Solicitar a exclusão de seus dados pessoais.
+
+Revogar o consentimento para uso de dados a qualquer momento.
+
+Para exercer esses direitos, entre em contato conosco através do e-mail fornecido abaixo.
+
+6. Privacidade de Crianças
+
+Nosso serviço não se dirige a menores de 13 anos. Não coletamos intencionalmente informações de identificação pessoal de crianças. Se você é pai ou responsável e sabe que seu filho nos forneceu dados pessoais, entre em contato conosco. Se tomarmos conhecimento de que coletamos dados pessoais de crianças sem verificação do consentimento dos pais, tomamos medidas para remover essas informações de nossos servidores.
+
+7. Alterações nesta Política de Privacidade
+
+Podemos atualizar nossa Política de Privacidade periodicamente. Recomendamos que você revise esta página regularmente para verificar quaisquer alterações. As alterações entram em vigor quando são publicadas nesta página.
+
+8. Contato
+
+Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco:
+
+E-mail: claudio.ramos@fullstore.io
+
+Website: https://fullstore.io
